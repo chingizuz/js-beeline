@@ -1,0 +1,331 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    font-family: 'Noto Sans', sans-serif;
+}
+span, a, label {
+    display: inline-block;
+}
+img {
+    max-width: 100%;
+    height: auto;
+}
+/* help parts */
+.helpbuttons {
+    position: fixed;
+    right: 15px;
+    bottom: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    z-index: 10;
+}
+.hidehelpbuttons {
+    display: none;
+}
+.helpbutton {
+    cursor: pointer;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+}
+.helpbutton1 {
+    border-radius: 50%;
+    display: inline-flex;
+    box-shadow: 0 9px 15px  rgb(105, 105, 105);
+    margin-bottom: 10px;
+}
+.helpbutton2 {
+    background-color: #fed806;
+    padding: 5px 25px;
+    border-radius: 30px;
+    font-size: 17px;
+}
+.helpimg {
+    width: 100px;
+    border: 2px solid #fed806;
+    border-radius: 50%;
+}
+.helpbox {
+    position: fixed;
+    right: 27px;
+    bottom: 30px;
+    z-index: 20;
+    background-image: url("./img/christmas_bg.jpeg");
+    background-position: center;
+    background-size: cover;
+    padding: 25px;
+    border-radius: 15px;
+    width: 430px;
+    box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.461);
+    display: none;
+}
+.showhelpbox {
+    display: block;
+}
+.helpclose {
+    position: absolute;
+    right: 0;
+    top: 0;
+    background-color: black;
+    color: white;
+    width: 32px;
+    height: 32px;
+    border-radius: 7px;
+    font-size: 24px;
+    padding: 0;
+    cursor: pointer;
+    border: none;
+    transform: translateY(calc(-100% - 10px));
+    right: 5px;
+}
+.helptext {
+    margin-bottom: 80px;
+    width: 250px;
+    margin-left: auto;
+    background-color: #fed806;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 15px;
+}
+.helpform {
+    display: flex;
+    background-color: #f6f7f8;
+    width: 300px;
+    overflow: hidden;
+    border-radius: 7px;
+    margin-left: auto;
+}
+.helptextarea {
+    max-height: 33px;
+    font-size: 18px;
+    resize: none;
+    padding: 3px 10px;
+    border: none;
+    background-color: transparent;
+    flex-grow: 1;
+    outline: none;
+}
+.helpsubmit {
+    border: none;
+    background-color: transparent;
+    padding: 3px 10px;
+    outline: none;
+}
+/* main parts */
+.container {
+    max-width: 1800px;
+    margin: 0 auto;
+}
+.header, .header__nav, .header__right {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+}
+.header {
+    padding: 20px 150px;
+}
+.brand {
+    text-decoration: none;
+    margin-right: 15px;
+}
+.logo {
+    width: 130px;
+}
+.link {
+    text-decoration: none;
+    color: black;
+    margin-left: 24px;
+    font-size: 18px;
+}
+.btn {
+    padding: 10px 15px;
+    font-size: 15px;
+    display: inline-flex;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-left: 15px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+.search {
+    border: 1px solid black;
+    background-color: transparent;
+}
+.login {
+    background-color: #fed806;
+    border: 1px solid #fed806;
+}
+.searchicon {
+    font-size: 18px;
+    margin-right: 5px;
+}
+.slide__img {
+    width: 100%;
+    display: block;
+}
+.tarifs {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 80px 150px;
+    background-color: #f6f7f8;
+}
+.tarif {
+    width: 31%;
+    background-color: white;
+    padding: 60px 25px 25px;
+    border-radius: 10px;
+}
+.tarif__name {
+    background-color: #fed806;
+    text-transform: uppercase;
+    display: inline-block;
+    padding: 4px 15px;
+    margin-bottom: 20px;
+    font-size: 22px;
+    border-radius: 6px;
+}
+.tarif__text {
+    border-bottom: 1px solid silver;
+    padding: 10px 4px;
+    font-size: 18px;
+}
+.tarif__price {
+    font-size: 18px;
+    font-weight: bold;
+    padding: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+}
+.price__num {
+    font-size: 30px;
+    margin-right: 5px;
+}
+.tarif__connect {
+    border-radius: 6px;
+    width: 100%;
+    background-color: #fed806;
+    border: none;
+    padding: 7px;
+    font-size: 18px;
+    cursor: pointer;
+}
+.content {
+    padding: 60px 150px;
+}
+.title {
+    margin-bottom: 20px;
+    font-size: 30px;
+}
+.text {
+    margin-bottom: 16px;
+    line-height: 1.6;
+    font-size: 20px;
+}
+.footer {
+    padding: 60px 150px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 19px;
+    background-color: #e8ecef;
+}
+.footer__link {
+    text-decoration: none;
+    color: black;
+}
+
+@media screen and (max-width: 1400px) {
+    .header {
+        padding: 20px 30px;
+    }
+    .tarifs, .content, .footer {
+        padding: 30px 50px;
+    }
+    .tarif {
+        width: 32%;
+        padding: 30px 20px 20px;
+    }
+}
+@media screen and (max-width: 1000px) {
+    .tarifs {
+        row-gap: 15px;
+    }
+    .tarif {
+        width: 49%;
+    }
+}
+@media screen and (max-width: 800px) {
+    .header, .tarifs, .content {
+        padding: 15px;
+    }
+    .footer {
+        padding: 30px 20px;
+    }
+    .header {
+        flex-direction: column;
+    }
+    .header__nav {
+        width: 100%;
+        justify-content: center;
+        text-align: center;
+    }
+    .brand {
+        margin-bottom: 12px;
+        margin-right: 0;
+        width: 100%;
+    }
+    .link {
+        margin: 0 15px;
+    }
+    .header__right {
+        margin-top: 12px;
+    }
+    .search {
+        margin-left: 0;
+    }
+    .tarif {
+        width: 100%;
+    }
+}
+@media screen and (max-width: 500px) {
+    .helpbuttons {
+        right: 10px;
+        bottom: 10px;
+    }
+    .helpimg {
+        width: 85px;
+    }
+    .helpbutton2 {
+        padding: 5px 20px;
+        border-radius: 24px;
+        font-size: 16px;
+    }
+    .helpbox {
+        width: calc(100% - 20px);
+        right: 10px;
+        bottom: 10px;
+        padding: 15px;
+    }
+    .helptext {
+        width: 90%;
+        margin-bottom: 40px;
+    }
+    .helpform {
+        width: 100%;
+    }
+    .helptextarea {
+        font-size: 16px;
+    }
+    .footer {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+}
